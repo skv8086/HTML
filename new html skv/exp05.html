@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Page with Frames</title>
+</head>
+<body>
+
+<h2 align="center">Fruits, Vegetables</h2>
+
+<div style="display:flex; gap:10px;">
+
+    <!-- Left Frame -->
+    <div style="width:30%; border:1px solid black; padding:15px;">
+        <h3>List of Items</h3>
+
+         <a href="https://en.wikipedia.org/wiki/Mango"
+           target="details">Mango</a><br>
+        <a href="https://en.wikipedia.org/wiki/Apple"
+           target="details">Apple</a><br>
+        <a href="https://en.wikipedia.org/wiki/Banana"
+           target="details">Banana</a><br>
+
+        <a href="https://en.wikipedia.org/wiki/Carrot"
+           target="details">Carrot</a><br>
+        <a href="https://en.wikipedia.org/wiki/Tomato"
+           target="details">Tomato</a><br>
+
+      
+    </div>
+
+    <!-- Right Frame -->
+    <iframe
+        name="details"
+        src="https://en.wikipedia.org/wiki/Mango"
+        style="width:70%; height:500px; border:1px solid black;">
+    </iframe>
+
+</div>
+
+</body>
+</html>

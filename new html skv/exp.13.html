@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulb ON OFF</title>
+</head>
+<body>
+
+    <h2>Light Bulb ON / OFF</h2>
+
+    <img id="myImage"
+    src="https://www.w3schools.com/js/pic_bulboff.gif"
+    width="100" height="150">
+
+    <br><br>
+
+    <button onclick="turnOn()">Turn on the light</button>
+
+    <button onclick="turnOff()">Turn off the light</button>
+
+    <script>
+        function turnOn() {
+            document.getElementById("myImage").src =
+            "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+
+        function turnOff() {
+            document.getElementById("myImage").src =
+            "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+    </script>
+
+</body>
+</html>

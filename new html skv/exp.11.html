@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Side Bar Example</title>
+
+    <style>
+        /* Side Navigation Bar */
+        .sidenav {
+            height: 100%;
+            width: 100px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: green;
+            padding-top: 20px;
+        }
+
+        /* Anchor Tags */
+        .sidenav a {
+            display: block;
+            text-decoration: none;
+            padding: 6px 8px 6px 10px;
+            color: white;
+        }
+
+        /* Mouse Over Effect */
+        .sidenav a:hover {
+            color: red;
+        }
+
+        /* Main Content */
+        .main {
+            margin-left: 100px;
+            padding: 0px 10px;
+            height: 2000px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidenav">
+        <a href="#about">About Us</a>
+        <a href="#department">Department</a>
+        <a href="#vision">Vision & Mission</a>
+        <a href="#contact">Contact Us</a>
+    </div>
+
+    <div class="main">
+        <h1>Side Bar Example</h1>
+
+        <h2 id="about">About Us</h2>
+        <p>Welcome to our college website.</p>
+
+        <h2 id="department">Department</h2>
+        <p>Our college has different departments.</p>
+
+        <h2 id="vision">Vision and Mission</h2>
+        <p>Our vision is to provide quality education.</p>
+
+        <h2 id="contact">Contact Us</h2>
+        <p>Contact us for more information.</p>
+    </div>
+
+</body>
+</html>

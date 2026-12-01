@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Striped Table</title>
+
+    <style>
+        #myTable {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        #myTable th {
+            padding-top: 20px;
+            padding-bottom: 20px;
+            text-align: left;
+            color: white;
+            background-color: #b22222;
+            border: 1px solid grey;
+        }
+
+        #myTable td {
+            padding: 8px;
+            border: 1px solid grey;
+        }
+
+        #myTable tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        #myTable tr:hover {
+            background-color: #b0e0e6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table id="myTable">
+        <tr>
+            <th>SL.No</th>
+            <th>Admission No</th>
+            <th>Name</th>
+            <th>Email ID</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>19mp2185</td>
+            <td>ABC</td>
+            <td>abc@gmail.com</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>19mp2186</td>
+            <td>XYZ</td>
+            <td>xyz@gmail.com</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>19mp2187</td>
+            <td>BCD</td>
+            <td>bcd@gmail.com</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>19mp2188</td>
+            <td>EFG</td>
+            <td>efg@gmail.com</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>19mp2189</td>
+            <td>UVW</td>
+            <td>uvw@gmail.com</td>
+        </tr>
+    </table>
+
+</body>
+</html>
